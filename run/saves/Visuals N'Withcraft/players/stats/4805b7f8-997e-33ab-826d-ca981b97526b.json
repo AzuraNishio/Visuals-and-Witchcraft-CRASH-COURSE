@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 1,
+      "minecraft:dark_oak_sapling": 4,
+      "minecraft:birch_fence": 66,
+      "minecraft:birch_slab": 17,
+      "minecraft:debug_stick": 61,
+      "minecraft:glow_ink_sac": 2,
+      "minecraft:water_bucket": 1,
+      "minecraft:bone_meal": 233,
+      "minecraft:birch_hanging_sign": 3,
+      "minecraft:stripped_birch_log": 6,
+      "minecraft:yellow_dye": 2,
+      "minecraft:lantern": 12,
+      "minecraft:birch_fence_gate": 4,
+      "minecraft:spruce_sapling": 87,
+      "minecraft:oak_sapling": 2,
+      "minecraft:coarse_dirt": 16,
+      "minecraft:iron_shovel": 88
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 57,
+      "minecraft:time_since_rest": 29536,
+      "minecraft:walk_one_cm": 120717,
+      "minecraft:total_world_time": 30958,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 118093,
+      "minecraft:crouch_one_cm": 984,
+      "minecraft:sneak_time": 688,
+      "minecraft:play_time": 29536,
+      "minecraft:jump": 55,
+      "minecraft:time_since_death": 29536
+    },
+    "minecraft:picked_up": {
+      "minecraft:lantern": 2,
+      "minecraft:poppy": 3,
+      "minecraft:wheat_seeds": 1
+    }
+  },
+  "DataVersion": 5141
+}

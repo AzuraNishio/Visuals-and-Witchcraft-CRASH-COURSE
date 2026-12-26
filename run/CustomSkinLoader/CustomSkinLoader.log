@@ -1,0 +1,101 @@
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: CustomSkinLoader 15.2
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: DataDir: /home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Operating System: Linux (amd64) version 7.0.0-31-generic
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Java Version: 25.0.1, Oracle Corporation
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Minecraft: 26.4.1 (Fabric 0.20.1)
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Config File: /home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader/CustomSkinLoader.json
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Try to load config.
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Successfully load config.
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: GameProfile
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MojangAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: Legacy
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSkinAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: CustomSkinAPIPlus
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: UniSkinAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: ElyByAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: MinecraftCapesAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Add a profile loader: WynntilsAPI
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: Successfully update config.
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: version : 15.2
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: buildNumber : 42
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: loadlist : [{ "name": "GameProfile", "type": "GameProfile" }, { "name": "Mojang", "type": "MojangAPI", "apiRoot": "https://api.mojang.com/", "sessionRoot": "https://sessionserver.mojang.com/" }, { "name": "LittleSkin", "type": "CustomSkinAPI", "root": "https://littleskin.cn/csl/" }, { "name": "BlessingSkin", "type": "CustomSkinAPI", "root": "https://skin.prinzeugen.net/" }, { "name": "ElyBy", "type": "ElyByAPI", "root": "http://skinsystem.ely.by/textures/" }, { "name": "SkinMe", "type": "UniSkinAPI", "root": "http://www.skinme.cc/uniskin/" }, { "name": "TLauncher", "type": "ElyByAPI", "root": "https://auth.tlauncher.org/skin/profile/texture/login/" }, { "name": "GlitchlessGames", "type": "ElyByAPI", "root": "https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=" }, { "name": "LocalSkin", "type": "Legacy", "checkPNG": "false", "skin": "LocalSkin/skins/{USERNAME}.png", "model": "slim", "cape": "LocalSkin/capes/{USERNAME}.png", "elytra": "LocalSkin/elytras/{USERNAME}.png" }, { "name": "MinecraftCapes", "type": "MinecraftCapesAPI", "root": "https://api.minecraftcapes.net/profile/" }, { "name": "OptiFine", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "https://optifine.net/capes/{USERNAME}.png" }, { "name": "Wynntils", "type": "WynntilsAPI", "root": "https://athena.wynntils.com/user/getInfo" }, { "name": "CloakPlus", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "http://161.35.130.99/capes/{USERNAME}.png" }, { "name": "Cosmetica", "type": "Legacy", "checkPNG": "false", "model": "auto", "cape": "https://api.cosmetica.cc/get/cloak?username={USERNAME}&uuid={STANDARD_UUID}&nothirdparty" }]
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: enableTransparentSkin : true
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: forceLoadAllTextures : true
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: enableCape : true
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: threadPoolSize : 8
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: enableLogStdOut : false
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: cacheExpiry : 30
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: forceUpdateSkull : false
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: enableLocalProfileCache : false
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: enableCacheAutoClean : false
+[2026-12-24 18:33:13] [Render thread/INFO] [CustomSkinLoader Core]: forceDisableCache : false
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: Loading AzuraNishio's profile.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 1/14 Try to load profile from 'GameProfile'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 2/14 Try to load profile from 'Mojang'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 3/14 Try to load profile from 'LittleSkin'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 4/14 Try to load profile from 'BlessingSkin'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 5/14 Try to load profile from 'ElyBy'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 6/14 Try to load profile from 'SkinMe'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 7/14 Try to load profile from 'TLauncher'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 8/14 Try to load profile from 'GlitchlessGames'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 9/14 Try to load profile from 'LocalSkin'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 10/14 Try to load profile from 'MinecraftCapes'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (GameProfile)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 11/14 Try to load profile from 'OptiFine'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 12/14 Try to load profile from 'Wynntils'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 13/14 Try to load profile from 'CloakPlus'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (TLauncher)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://auth.tlauncher.org/skin/profile/texture/login/AzuraNishio' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Mojang)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: 14/14 Try to load profile from 'Cosmetica'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (GlitchlessGames)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=AzuraNishio' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/DEBUG] [CustomSkinLoader Core]: Try to request 'http://skinsystem.ely.by/textures/AzuraNishio' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (OptiFine)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://optifine.net/capes/AzuraNishio.png' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (LittleSkin)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://littleskin.cn/csl/AzuraNishio.json' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (CloakPlus)/DEBUG] [CustomSkinLoader Core]: Try to request 'http://161.35.130.99/capes/AzuraNishio.png' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (BlessingSkin)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://skin.prinzeugen.net/AzuraNishio.json' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (SkinMe)/DEBUG] [CustomSkinLoader Core]: Try to request 'http://www.skinme.cc/uniskin/AzuraNishio.json' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Mojang)/INFO] [CustomSkinLoader Core]: Payload: ["AzuraNishio"]
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/DEBUG] [CustomSkinLoader Core]: Cache file found (Length: 0 , Path: '/home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader/caches/304790242b3c656d648f12d497a5d5939877fdee' , Expire: 1798150446)
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/INFO] [CustomSkinLoader Core]: Try to load from cache '/home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader/caches/304790242b3c656d648f12d497a5d5939877fdee'.
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/DEBUG] [CustomSkinLoader Core]: Successfully load from cache
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/DEBUG] [CustomSkinLoader Core]: Content: 
+[2026-12-24 18:33:13] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (ElyBy)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Mojang)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 3)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Mojang)/DEBUG] [CustomSkinLoader Core]: Content: [ ]
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Mojang)/INFO] [CustomSkinLoader Core]: Profile not found.(AzuraNishio's profile not found.)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Wynntils)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Wynntils)/INFO] [CustomSkinLoader Core]: Payload: ["AzuraNishio"]
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (OptiFine)/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (OptiFine)/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (TLauncher)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: -1)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (TLauncher)/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 2 , Path: '/home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader/caches/7f73cfad8e6bac8ac2856fb88a73e263edd4e719' , Expire: 1798148086)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (TLauncher)/DEBUG] [CustomSkinLoader Core]: Content: {}
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (TLauncher)/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (LittleSkin)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 2)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (LittleSkin)/DEBUG] [CustomSkinLoader Core]: Saved to cache (Length: 2 , Path: '/home/azura/Tera2/BigHome/Coisas/github/Minecraft mods/visuals-and-withcraft/run/CustomSkinLoader/caches/f9902770da3bd96420bb3c3c3da07732210542d2' , Expire: 1798148087)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (LittleSkin)/DEBUG] [CustomSkinLoader Core]: Content: {}
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (LittleSkin)/INFO] [CustomSkinLoader Core]: Both skin and cape not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (BlessingSkin)/DEBUG] [CustomSkinLoader Core]: Failed to request (Response Code: 404)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (BlessingSkin)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (GlitchlessGames)/DEBUG] [CustomSkinLoader Core]: Failed to request https://games.glitchless.ru/api/minecraft/users/profiles/textures/?nickname=AzuraNishio (Exception: java.net.UnknownHostException: games.glitchless.ru)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (GlitchlessGames)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Wynntils)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 3)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Wynntils)/DEBUG] [CustomSkinLoader Core]: Content: [ ]
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Wynntils)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (MinecraftCapes)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (SkinMe)/DEBUG] [CustomSkinLoader Core]: Failed to request http://www.skinme.cc/uniskin/AzuraNishio.json (Exception: java.net.UnknownHostException: www.skinme.cc)
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (SkinMe)/INFO] [CustomSkinLoader Core]: Profile not found.
+[2026-12-24 18:33:14] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (MinecraftCapes)/INFO] [CustomSkinLoader Core]: Payload: ["AzuraNishio"]
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (MinecraftCapes)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 3)
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (MinecraftCapes)/DEBUG] [CustomSkinLoader Core]: Content: [ ]
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (MinecraftCapes)/INFO] [CustomSkinLoader Core]: Profile url not found.
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Cosmetica)/DEBUG] [CustomSkinLoader Core]: Try to request 'https://api.mojang.com/profiles/minecraft' with user agent 'CustomSkinLoader/15.2 (Minecraft/26.4.1; Fabric/0.20.1; Java/25.0.1)'.
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Cosmetica)/INFO] [CustomSkinLoader Core]: Payload: ["AzuraNishio"]
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Cosmetica)/DEBUG] [CustomSkinLoader Core]: Successfully request (Response Code: 200 , Content Length: 3)
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Cosmetica)/DEBUG] [CustomSkinLoader Core]: Content: [ ]
+[2026-12-24 18:33:15] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (Cosmetica)/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2026-12-24 18:33:23] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (CloakPlus)/DEBUG] [CustomSkinLoader Core]: Failed to request http://161.35.130.99/capes/AzuraNishio.png (Exception: java.net.SocketTimeoutException: Connect timed out)
+[2026-12-24 18:33:23] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d> (CloakPlus)/INFO] [CustomSkinLoader Core]: No texture could be found.
+[2026-12-24 18:33:23] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: AzuraNishio's profile loaded. (10023ms)
+[2026-12-24 18:33:23] [AzuraNishio <1fbbc579-d194-3df4-a554-80268742ad0d>/INFO] [CustomSkinLoader Core]: (SkinUrl: (LOCAL_LEGACY)5fc325c94bb2139f1d681bd4852bd3975eff5279,LocalSkin/skins/AzuraNishio.png , Model: slim , CapeUrl: null  , Expiry: 1798148033)

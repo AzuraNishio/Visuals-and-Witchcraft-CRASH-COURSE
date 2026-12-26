@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:spruce_log": 48,
+      "minecraft:grass_block": 176,
+      "minecraft:birch_fence": 17,
+      "minecraft:lantern": 7,
+      "minecraft:spruce_sapling": 49,
+      "minecraft:andesite_slab": 18,
+      "minecraft:diamond_shovel": 93
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 48739,
+      "minecraft:walk_one_cm": 129669,
+      "minecraft:leave_game": 16,
+      "minecraft:damage_taken": 50,
+      "minecraft:play_time": 48739,
+      "minecraft:jump": 746,
+      "minecraft:time_since_death": 48739,
+      "minecraft:sprint_one_cm": 33647,
+      "minecraft:fall_one_cm": 891,
+      "minecraft:total_world_time": 68948,
+      "minecraft:fly_one_cm": 159717,
+      "minecraft:crouch_one_cm": 608,
+      "minecraft:sneak_time": 405
+    }
+  },
+  "DataVersion": 5141
+}

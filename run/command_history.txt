@@ -1,0 +1,29 @@
+/tp 0 100 0
+/fill 0 95 0 0 95 0 stone
+/fill 0 97 0 0 97 0 stone
+/fill -100 96 -50 100 96 50 stone
+/fill -100 97 -50 100 97 50 stone
+/fill -100 97 -5 100 97 5 minecraft:dark_oak_planks
+/fill -100 96 -50 100 96 50 minecraft:dark_oak_planks
+/fill -100 97 -50 100 97 50 minecraft:dark_oak_planks
+/fill -100 97 -50 100 97 50 minecraft:grass_block
+/weather clear
+/kill @e[type=!minecraft:player]
+/difficulty peaceful
+/give @s minecraft:debug_stick
+/time set minecraft:night
+/time set minecraft:day
+/gamerule random_tick_speed
+/gamerule random_tick_speed 100
+/gamerule random_tick_speed 1000
+/time set minecraft:night
+/gamemode survival
+/gamemode creative
+/fill ~10 ~-3 ~40 ~-10 ~0 ~-40 minecraft:grass_block
+/time set minecraft:day
+/weather clear
+/gamerule random_tick_speed 30000
+/fill ~10 ~-7 ~40 ~ ~0 ~-40 air
+/fill ~10 ~-7 ~40 ~-15 ~-1 ~-40 minecraft:grass_block
+/time set minecraft:night
+/clear

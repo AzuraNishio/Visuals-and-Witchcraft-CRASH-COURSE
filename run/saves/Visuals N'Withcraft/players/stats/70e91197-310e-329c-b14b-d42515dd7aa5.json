@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1778,
+      "minecraft:time_since_rest": 2406,
+      "minecraft:walk_one_cm": 8601,
+      "minecraft:total_world_time": 2406,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 816,
+      "minecraft:crouch_one_cm": 67,
+      "minecraft:sneak_time": 12,
+      "minecraft:play_time": 2406,
+      "minecraft:jump": 2,
+      "minecraft:time_since_death": 2406
+    },
+    "minecraft:used": {
+      "minecraft:red_dye": 1,
+      "minecraft:yellow_dye": 1,
+      "minecraft:birch_sign": 4,
+      "minecraft:glow_ink_sac": 1
+    }
+  },
+  "DataVersion": 5141
+}

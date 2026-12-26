@@ -1,0 +1,16 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:deep_cold_ocean": "2026-12-23 19:56:02 -0300",
+      "minecraft:grove": "2026-12-23 19:55:52 -0300"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-23 19:55:51 -0300"
+    },
+    "done": true
+  },
+  "DataVersion": 5141
+}
